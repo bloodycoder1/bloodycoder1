@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="640" height="576" viewBox="0 0 640 576">
-<rect x="0" y="0" width="640" height="576" rx="10" fill="#1a1b26"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="306" viewBox="0 0 640 306">
+<rect x="0" y="0" width="640" height="306" rx="10" fill="#1a1b26"/>
 <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#7aa2f7"/><stop offset="100%" stop-color="#bb9af7"/></linearGradient></defs>
 <text x="16" y="34" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#c0caf5">Skills</text>
 <text x="16" y="60" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#a9b1d6">React</text>
@@ -38,40 +38,4 @@
 <rect x="180" y="288" width="360" height="10" rx="5" fill="#414868"/>
 <rect x="180" y="288" width="295" height="10" rx="5" fill="url(#g)"/>
 <text x="556" y="300" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#c0caf5">82%</text>
-<text x="16" y="330" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#a9b1d6">Redis</text>
-<rect x="180" y="318" width="360" height="10" rx="5" fill="#414868"/>
-<rect x="180" y="318" width="280" height="10" rx="5" fill="url(#g)"/>
-<text x="556" y="330" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#c0caf5">78%</text>
-<text x="16" y="360" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#a9b1d6">REST APIs</text>
-<rect x="180" y="348" width="360" height="10" rx="5" fill="#414868"/>
-<rect x="180" y="348" width="316" height="10" rx="5" fill="url(#g)"/>
-<text x="556" y="360" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#c0caf5">88%</text>
-<text x="16" y="390" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#a9b1d6">LangChain</text>
-<rect x="180" y="378" width="360" height="10" rx="5" fill="#414868"/>
-<rect x="180" y="378" width="270" height="10" rx="5" fill="url(#g)"/>
-<text x="556" y="390" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#c0caf5">75%</text>
-<text x="16" y="420" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#a9b1d6">Redux Toolkit</text>
-<rect x="180" y="408" width="360" height="10" rx="5" fill="#414868"/>
-<rect x="180" y="408" width="306" height="10" rx="5" fill="url(#g)"/>
-<text x="556" y="420" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#c0caf5">85%</text>
-<text x="16" y="450" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#a9b1d6">Zustand</text>
-<rect x="180" y="438" width="360" height="10" rx="5" fill="#414868"/>
-<rect x="180" y="438" width="295" height="10" rx="5" fill="url(#g)"/>
-<text x="556" y="450" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#c0caf5">82%</text>
-<text x="16" y="480" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#a9b1d6">Jest</text>
-<rect x="180" y="468" width="360" height="10" rx="5" fill="#414868"/>
-<rect x="180" y="468" width="288" height="10" rx="5" fill="url(#g)"/>
-<text x="556" y="480" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#c0caf5">80%</text>
-<text x="16" y="510" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#a9b1d6">Docker</text>
-<rect x="180" y="498" width="360" height="10" rx="5" fill="#414868"/>
-<rect x="180" y="498" width="280" height="10" rx="5" fill="url(#g)"/>
-<text x="556" y="510" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#c0caf5">78%</text>
-<text x="16" y="540" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#a9b1d6">Git &amp; GitHub Actions</text>
-<rect x="180" y="528" width="360" height="10" rx="5" fill="#414868"/>
-<rect x="180" y="528" width="306" height="10" rx="5" fill="url(#g)"/>
-<text x="556" y="540" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#c0caf5">85%</text>
-<text x="16" y="570" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#a9b1d6">Jira</text>
-<rect x="180" y="558" width="360" height="10" rx="5" fill="#414868"/>
-<rect x="180" y="558" width="288" height="10" rx="5" fill="url(#g)"/>
-<text x="556" y="570" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#c0caf5">80%</text>
 </svg>
