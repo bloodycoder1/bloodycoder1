@@ -40,8 +40,8 @@ Associate Software Engineer at TEST Yantra (since May 2025) — building full-st
 
 ## 📊 GitHub stats
 
-![Prajwal's GitHub stats](https://github-readme-stats.vercel.app/api?username=bloodycoder1&show_icons=true&theme=tokyonight&hide_border=true)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=bloodycoder1&layout=compact&theme=tokyonight&hide_border=true)
+![Prajwal's GitHub stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=bloodycoder1&theme=tokyonight)
+![Top languages](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=bloodycoder1&theme=tokyonight)
 ![Streak](https://github-readme-streak-stats.herokuapp.com/?user=bloodycoder1&theme=tokyonight&hide_border=true)
 
 ---
