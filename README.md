@@ -1,8 +1,8 @@
 # Hi, I'm Prajwal Unhale 👋
 
-**Full Stack Developer | MERN · Next.js · TypeScript | Technical Trainer**
+**Full Stack Developer | MERN · Next.js · TypeScript**
 
-Associate Software Engineer at TEST Yantra (since May 2025) — building full-stack apps with React, Next.js, TypeScript, Node.js and MongoDB. I've trained and mentored 1,000+ students and freshers.
+Associate Software Engineer at TEST Yantra (since May 2025) — building full-stack apps with React, Next.js, TypeScript, Node.js and MongoDB.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-prajwal--unhale--802a08277-0A66C2?style=flat&logo=linkedin)](https://linkedin.com/in/prajwal-unhale-802a08277)
 [![Email](https://img.shields.io/badge/Email-prajwalunhale%40gmail.com-EA4335?style=flat&logo=gmail)](mailto:prajwalunhale@gmail.com)
