@@ -24,6 +24,10 @@ Associate Software Engineer at TEST Yantra (since May 2025) — building full-st
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white)
 
+## 📶 Skills proficiency
+
+![Skills proficiency](./skills.svg)
+
 ---
 
 ## 🚀 Featured work
